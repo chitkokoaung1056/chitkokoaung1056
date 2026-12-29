@@ -1,24 +1,42 @@
 # Hi, I'm Chit Ko Ko Aung 👋
 
-I am a Final-Year Computer Science student and aspiring full-stack developer focused on building modern web applications.
+I'm a Computer Science student and aspiring Software Engineer with hands-on experience in backend development, mobile applications, and full-stack software projects.
 
 ## 👨‍💻 About Me
 
-- 🎯 Passionate about software development and web technologies  
-- 📚 Currently learning React Native and modern JavaScript frameworks/libraries  
-- 🚀 Interested in building full-stack applications with clean architecture  
-- 🤝 Open to collaborating on full-stack and open-source projects  
+- 💻 Interested in building practical software solutions.
+- 🚀 Experienced in developing REST APIs and mobile applications.
+- 🗺️ Worked on a Geospatial Platform during my software engineering internship.
+- 🛠️ Interested in clean architecture, database design, and scalable systems.
+- 📚 Continuously learning new technologies and improving my engineering skills.
 
-## 🌱 Current Focus
+## 🧰 Tech Stack
 
-- React / Next.js ecosystem  
-- React Native mobile development  
-- Supabase and backend integration  
-- Improving system design and development practices  
+**Languages**
+- Python, C#, JavaScript, Java, SQL
 
-## 💡 Goals
+**Backend**
+- FastAPI, ASP.NET Core, REST APIs
 
-- Build scalable full-stack applications  
-- Contribute to meaningful open-source projects  
-- Grow as a professional software engineer  
+**Frontend & Mobile**
+- React.js, Next.js, React Native, Flutter
 
+**Database**
+- PostgreSQL, PostGIS
+
+**Tools & Technologies**
+- Git, GitHub, Docker, VS Code
+
+## 🌱 Currently Learning
+
+- ASP.NET Core and C# backend development
+- Authentication and Authorization (JWT, RBAC)
+- Software Architecture and Design Patterns
+- React Native mobile development
+
+## 🎯 Goals
+
+- Build reliable and scalable software applications.
+- Strengthen backend and full-stack development skills.
+- Develop real-world projects with maintainable architecture.
+- Grow as a professional Software Engineer.
